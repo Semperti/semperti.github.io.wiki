@@ -1,4 +1,4 @@
-# Manual de Estilo de Comunidades Técnicas - Semperti
+# Manual de Estilo de Comunidades Técnicas
 
 El Manual de Estilo es el resultado de un ejercicio permanente de comunicación para informar y motivar la participación de las audiencias técnicas en los diversos planes, programas y proyectos que Semperti realice.
 Recoge de manera práctica y detallada el trabajo que se hace en los procesos de comunicaciones, imagen y publicidad bajo principios de coherencia, transparencia, reputación y fortalecimiento institucional. El Manual de Estilo nace como una herramienta fundamental para ser una guía fundamental para que nuestros emisores mantengan un discurso permanente y articulado, con palabras claves y temas a destacar ante las comunicaciones externas y otro tipo de audiencias.
