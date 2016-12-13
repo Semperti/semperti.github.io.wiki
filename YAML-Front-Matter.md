@@ -11,10 +11,14 @@ Al utilizar Jekyll como generador de sitios, los posts deben tener una cabecera 
 
 ## Ejemplo
 
----
+\---
 layout: post
+
 title: La Revolución Industrial
+
 date: 1869-08-15 22:05
+
 author: George Westinghouse
+
 categories: revolución hierro electricidad
----
+\---
