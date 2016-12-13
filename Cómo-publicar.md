@@ -14,7 +14,7 @@ Una vez dentro de la organización se deberá seleccionar el repositorio Sempert
 
 Una vez dentro del directorio de \_posts se deberá crear el archivo que representará la entrada en el Blog mediante el boton de "Crear Nuevo Archivo".
 
-El nombre del archivo deberá tener el formato AAAA-MM-DD-nombre-del-post.md y seguirá la convención de escritura de Jekyll en formato Markdown.
+El nombre del archivo deberá tener el formato AAAA-MM-DD-nombre-del-post.md y seguirá la convención de escritura de Jekyll en formato Markdown. Esta convención incluye una cabecera con metadata la cual se explica en la Wiki: [[YAML Front Matter]].
 
 ![Crear Entrada Blog](.images/crear_archivo.png)
 
