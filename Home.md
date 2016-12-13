@@ -4,5 +4,6 @@ La misma contendrá información relativa a la publicación de posts en el blog.
 
 Info principal:
 
-* [[Cómo publicar]]
+* [[Cómo Publicar]]
+* [[Manual de Estilo]]
 * [[YAML Front Matter]]
