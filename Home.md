@@ -7,3 +7,8 @@ Info principal:
 * [[Cómo Publicar]]
 * [[Manual de Estilo]]
 * [[YAML Front Matter]]
+
+Preguntas frecuentes:
+
+* [[Imágenes en el Post]]
+* [[Código]]
