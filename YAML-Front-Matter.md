@@ -8,6 +8,7 @@ Al utilizar Jekyll como generador de sitios, los posts deben tener una cabecera 
 * _date_: Fecha del post en formato _AAAA-MM-DD HH:MM_
 * _author_: Autor del post.
 * _categories_: Tags que indican los tópicos relevantes del post.
+* _image_: Link a la imagen que se quiere utilizar como thumbnail para el post.
 
 ## Ejemplo
 
@@ -22,5 +23,7 @@ date: 1869-08-15 22:05
 author: George Westinghouse
 
 categories: revolución hierro electricidad
+
+image: /assets/1869-08-15-revolucion-industrial/image.png
 
 \---
