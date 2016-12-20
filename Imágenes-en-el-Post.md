@@ -1,0 +1,1 @@
+Para poder poner imágenes en un post, es necesario almacenarlas en el directorio _assets_, creando un subdirectorio para el post de la siguiente manera `/assets/AAAA-MM-DD-nombre-del-post/` y para incluirla en el mismo deberá utilizarse la sintaxis de Markdown de la siguiente manera `![Nombre de Referencia de la Imagen](/assets/AAAA-MM-DD-nombre-del-post/image.png)`
